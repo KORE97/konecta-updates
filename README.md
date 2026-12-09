@@ -5,12 +5,26 @@ Canal central oficial de metadatos de versiones de KONECTA ERP.
 ## Manifiesto estable
 
 - Archivo: [manifest.json](./manifest.json)
-- Endpoint HTTPS para consumo desde Apps Script:
+- Endpoint HTTPS que consultan las instalaciones:
   https://raw.githubusercontent.com/KORE97/konecta-updates/main/manifest.json
 
-## Diseño de distribución
+El endpoint RAW ya está disponible y no requiere activar GitHub Pages.
 
-- Todas las instalaciones KONECTA consultan este manifiesto central.
+## GitHub Pages
+
+Este repositorio incluye una página informativa y un workflow de despliegue en `.github/workflows/pages.yml`.
+
+Para publicar la página:
+1. Abre **Settings → Pages** en este repositorio.
+2. En **Build and deployment → Source**, selecciona **GitHub Actions**.
+3. Abre **Actions** y confirma que el workflow `Deploy KONECTA Update Center to GitHub Pages` finalice correctamente.
+
+Una vez publicado, la página informativa estará en:
+https://kore97.github.io/konecta-updates/
+
+## Política de distribución
+
+- Todas las instalaciones KONECTA consultan este mismo manifiesto central.
 - Cada instalación conserva sus propias hojas, archivos, usuarios y respaldos.
 - Publicar una versión en este repositorio **no despliega** código de Google Apps Script.
 - La instalación y las migraciones son asistidas y requieren autorización del administrador.

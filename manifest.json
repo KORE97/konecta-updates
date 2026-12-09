@@ -1,7 +1,7 @@
 {
   "product": "KONECTA ERP",
   "productCode": "KONECTA",
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "channel": "stable",
   "latestVersion": "1.0.0",
   "minimumVersion": "1.0.0",
@@ -11,5 +11,7 @@
   "deploymentUrl": "",
   "requiresMigration": false,
   "migrationId": "",
-  "mandatory": false
+  "mandatory": false,
+  "packageSha256": "",
+  "packageSizeBytes": 0
 }

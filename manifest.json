@@ -1,0 +1,15 @@
+{
+  "product": "KONECTA ERP",
+  "productCode": "KONECTA",
+  "schemaVersion": 1,
+  "channel": "stable",
+  "latestVersion": "1.0.0",
+  "minimumVersion": "1.0.0",
+  "publishedAt": "2026-12-09T00:00:00.000Z",
+  "releaseNotes": "Canal central estable inicial. La versión 1.0.0 coincide con la versión instalada; todavía no se publica un paquete de actualización.",
+  "packageUrl": "",
+  "deploymentUrl": "",
+  "requiresMigration": false,
+  "migrationId": "",
+  "mandatory": false
+}
